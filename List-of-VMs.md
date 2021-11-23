@@ -1,4 +1,3 @@
-List of VMs:
 
 Username is `ksr`
 
